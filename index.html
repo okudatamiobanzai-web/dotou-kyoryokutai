@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>道東協力隊マップ</title>
+<style>
+:root {
+  --bg: #f5f6f3;
+  --surface: #ffffff;
+  --text: #1a1f1a;
+  --text-mute: #6b7368;
+  --border: #e2e5dd;
+  --primary: #2c5f3f;
+  --primary-soft: #e7f0e9;
+  --kubo: #2563eb;
+  --kubo-soft: #dbeafe;
+  --onodera: #ea580c;
+  --onodera-soft: #fed7aa;
+  --shadow: 0 1px 3px rgba(0,0,0,.04), 0 1px 2px rgba(0,0,0,.06);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,.08);
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 24px 20px 80px; }
+
+header {
+  margin-bottom: 24px;
+}
+h1 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color: var(--primary);
+}
+.subtitle {
+  color: var(--text-mute);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--text-mute);
+}
+.stat strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.2;
+}
+.stat.kubo strong { color: var(--kubo); }
+.stat.onodera strong { color: var(--onodera); }
+
+nav.tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin: 24px 0 20px;
+  overflow-x: auto;
+}
+.tab {
+  background: none;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: var(--text-mute);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  font-family: inherit;
+  font-weight: 500;
+  transition: color .15s;
+}
+.tab:hover { color: var(--text); }
+.tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.view { display: none; }
+.view.active { display: block; }
+
+.controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.controls input,
+.controls select {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--text);
+}
+.controls input { flex: 1; min-width: 180px; }
+.controls input:focus,
+.controls select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+.controls button {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  color: var(--text);
+}
+.controls button:hover { background: var(--primary-soft); }
+
+.met-filter {
+  display: flex;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2px;
+}
+.met-filter button {
+  border: none;
+  background: none;
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--text-mute);
+}
+.met-filter button.active {
+  background: var(--primary);
+  color: white;
+}
+
+.tag-cloud {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  max-height: 140px;
+  overflow-y: auto;
+}
+.tag-chip {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  color: var(--text-mute);
+  transition: all .15s;
+  white-space: nowrap;
+}
+.tag-chip:hover { border-color: var(--primary); }
+.tag-chip.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+.tag-chip .count {
+  opacity: .6;
+  margin-left: 4px;
+  font-size: 11px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  cursor: pointer;
+  transition: all .15s;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-1px);
+}
+.card.unmet {
+  opacity: .55;
+  background: var(--bg);
+}
+.card.both-met {
+  border-color: var(--primary);
+  border-width: 2px;
+  padding: 13px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+.card-name {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.card-kana {
+  font-size: 11px;
+  color: var(--text-mute);
+  margin-top: 2px;
+}
+.card-meta {
+  font-size: 12px;
+  color: var(--text-mute);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.card-meta .municipality {
+  background: var(--primary-soft);
+  color: var(--primary);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.card-summary {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.45;
+}
+.card-mission {
+  font-size: 12px;
+  color: var(--text-mute);
+  font-style: italic;
+}
+.card-tags {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+.card-tag {
+  font-size: 10px;
+  color: var(--text-mute);
+  background: var(--bg);
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.met-badges {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.met-badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--text-mute);
+  border: 1px solid var(--border);
+  letter-spacing: .03em;
+}
+.met-badge.kubo.on {
+  background: var(--kubo);
+  color: white;
+  border-color: var(--kubo);
+}
+.met-badge.onodera.on {
+  background: var(--onodera);
+  color: white;
+  border-color: var(--onodera);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-mute);
+}
+.empty-state h3 { font-size: 18px; margin-bottom: 8px; color: var(--text); }
+.empty-state p { font-size: 14px; }
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.4);
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+  z-index: 100;
+  overflow-y: auto;
+}
+.modal-backdrop.open { display: flex; }
+.modal {
+  background: var(--surface);
+  border-radius: var(--radius);
+  max-width: 600px;
+  width: 100%;
+  padding: 24px;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--text-mute);
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal-close:hover { background: var(--bg); }
+
+.modal h2 { font-size: 22px; margin-bottom: 4px; }
+.modal .modal-kana { color: var(--text-mute); font-size: 13px; margin-bottom: 16px; }
+.modal-section { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
+.modal-section:first-of-type { border-top: none; padding-top: 0; }
+.modal-section h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--text-mute);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.modal-section p { font-size: 14px; }
+.modal-grid {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 8px 16px;
+  font-size: 14px;
+}
+.modal-grid dt { color: var(--text-mute); font-size: 13px; }
+.modal-grid dd { color: var(--text); }
+.modal-links { display: flex; gap: 8px; flex-wrap: wrap; }
+.modal-links a {
+  background: var(--primary-soft);
+  color: var(--primary);
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+.modal-links a:hover { background: var(--primary); color: white; }
+
+.memo-block {
+  background: var(--bg);
+  border-left: 3px solid var(--text-mute);
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-top: 6px;
+  white-space: pre-wrap;
+  color: var(--text);
+}
+.memo-block.kubo { border-left-color: var(--kubo); }
+.memo-block.onodera { border-left-color: var(--onodera); }
+.memo-meta { font-size: 11px; color: var(--text-mute); margin-bottom: 4px; font-weight: 600; }
+
+/* Dashboard */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+.chart-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.chart-card h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+.bar-chart .bar-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 40px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+.bar-chart .bar-label { color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-chart .bar-track { height: 14px; background: var(--bg); border-radius: 4px; overflow: hidden; }
+.bar-chart .bar-fill { height: 100%; background: var(--primary); border-radius: 4px; }
+.bar-chart .bar-fill.kubo { background: var(--kubo); }
+.bar-chart .bar-fill.onodera { background: var(--onodera); }
+.bar-chart .bar-count { text-align: right; color: var(--text-mute); font-size: 11px; }
+
+.donut-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.donut-item { font-size: 12px; }
+.donut-item strong { display: block; font-size: 22px; color: var(--primary); }
+.donut-item.kubo strong { color: var(--kubo); }
+.donut-item.onodera strong { color: var(--onodera); }
+
+/* Timeline */
+.timeline {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  overflow-x: auto;
+}
+.timeline-row {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  min-height: 32px;
+}
+.timeline-year {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-mute);
+  text-align: right;
+}
+.timeline-members {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.timeline-pill {
+  background: var(--primary-soft);
+  color: var(--primary);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.timeline-pill:hover { border-color: var(--primary); }
+.timeline-pill .muni {
+  font-size: 10px;
+  opacity: .7;
+  margin-left: 4px;
+}
+
+/* History */
+.history-list {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.history-item {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  font-size: 13px;
+}
+.history-item:last-child { border-bottom: none; }
+.history-date { color: var(--text-mute); font-size: 12px; }
+.history-msg { color: var(--text); }
+.history-author { color: var(--text-mute); font-size: 12px; }
+.history-loading { padding: 40px; text-align: center; color: var(--text-mute); }
+
+@media (max-width: 600px) {
+  .container { padding: 16px 12px 60px; }
+  h1 { font-size: 20px; }
+  .stat strong { font-size: 18px; }
+  .modal-grid { grid-template-columns: 80px 1fr; }
+  .history-item { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <h1>道東協力隊マップ</h1>
+  <p class="subtitle">根室・釧路管内の地域おこし協力隊と、道東で尖った取り組みをしている人材データベース</p>
+  <div class="stats">
+    <div class="stat"><strong id="stat-total">-</strong>登録人数</div>
+    <div class="stat"><strong id="stat-active">-</strong>現役</div>
+    <div class="stat kubo"><strong id="stat-kubo">-</strong>久保接触済</div>
+    <div class="stat onodera"><strong id="stat-onodera">-</strong>小野寺接触済</div>
+    <div class="stat"><strong id="stat-municipalities">-</strong>登録自治体</div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="list">リスト</button>
+  <button class="tab" data-tab="dashboard">ダッシュボード</button>
+  <button class="tab" data-tab="timeline">タイムライン</button>
+  <button class="tab" data-tab="history">更新履歴</button>
+</nav>
+
+<section id="view-list" class="view active">
+  <div class="controls">
+    <input type="search" id="search" placeholder="氏名・キーワードで検索">
+    <select id="sort">
+      <option value="name">五十音順</option>
+      <option value="joined_year_desc">着任年（新しい順）</option>
+      <option value="joined_year_asc">着任年（古い順）</option>
+      <option value="municipality">自治体順</option>
+      <option value="last_met">最終接触日</option>
+    </select>
+    <div class="met-filter" role="group">
+      <button data-met="all" class="active">すべて</button>
+      <button data-met="kubo">久保まだ</button>
+      <button data-met="onodera">小野寺まだ</button>
+      <button data-met="both">両方済</button>
+    </div>
+    <button id="export-csv">CSV書き出し</button>
+  </div>
+
+  <div class="tag-cloud" id="tag-cloud"></div>
+
+  <div class="cards" id="cards-grid"></div>
+  <div class="empty-state" id="empty-state" style="display:none">
+    <h3>該当するメンバーがいません</h3>
+    <p>検索条件・タグ選択を見直してください</p>
+  </div>
+</section>
+
+<section id="view-dashboard" class="view">
+  <div class="dashboard-grid">
+    <div class="chart-card">
+      <h3>自治体別 人数</h3>
+      <div class="bar-chart" id="chart-municipality"></div>
+    </div>
+    <div class="chart-card">
+      <h3>ステータス別</h3>
+      <div class="bar-chart" id="chart-status"></div>
+    </div>
+    <div class="chart-card">
+      <h3>着任年別</h3>
+      <div class="bar-chart" id="chart-year"></div>
+    </div>
+    <div class="chart-card">
+      <h3>接触状況</h3>
+      <div class="bar-chart" id="chart-met"></div>
+      <div class="donut-stats">
+        <div class="donut-item kubo"><strong id="kubo-rate">-</strong>久保 接触率</div>
+        <div class="donut-item onodera"><strong id="onodera-rate">-</strong>小野寺 接触率</div>
+      </div>
+    </div>
+    <div class="chart-card" style="grid-column: 1 / -1">
+      <h3>頻出タグ Top 20</h3>
+      <div class="bar-chart" id="chart-tags"></div>
+    </div>
+  </div>
+</section>
+
+<section id="view-timeline" class="view">
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<section id="view-history" class="view">
+  <div class="history-list" id="history-list">
+    <div class="history-loading">GitHubの更新履歴を読み込み中...</div>
+  </div>
+</section>
+
+</div>
+
+<div class="modal-backdrop" id="modal-backdrop">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script>
+const REPO = "shirubelab/dotou-kyoryokutai";
+let DATA = { members: [] };
+let activeTags = new Set();
+let activeMet = "all";
+let activeSearch = "";
+let activeSort = "name";
+
+async function load() {
+  try {
+    const r = await fetch("members.json?t=" + Date.now());
+    DATA = await r.json();
+  } catch(e) {
+    DATA = { members: [] };
+  }
+  render();
+}
+
+function filterMembers() {
+  let list = DATA.members || [];
+  if (activeSearch) {
+    const q = activeSearch.toLowerCase();
+    list = list.filter(m => {
+      const hay = [m.name, m.kana, m.summary, m.mission, m.affiliation, m.municipality, ...(m.tags || [])].filter(Boolean).join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+  }
+  if (activeTags.size > 0) {
+    list = list.filter(m => {
+      const tags = new Set(m.tags || []);
+      for (const t of activeTags) if (!tags.has(t)) return false;
+      return true;
+    });
+  }
+  if (activeMet === "kubo") list = list.filter(m => !m.kubo?.met);
+  if (activeMet === "onodera") list = list.filter(m => !m.onodera?.met);
+  if (activeMet === "both") list = list.filter(m => m.kubo?.met && m.onodera?.met);
+  return list;
+}
+
+function sortMembers(list) {
+  const sorted = [...list];
+  if (activeSort === "name") sorted.sort((a,b) => (a.kana || a.name || "").localeCompare(b.kana || b.name || "", "ja"));
+  if (activeSort === "joined_year_desc") sorted.sort((a,b) => (b.joined_year || 0) - (a.joined_year || 0));
+  if (activeSort === "joined_year_asc") sorted.sort((a,b) => (a.joined_year || 9999) - (b.joined_year || 9999));
+  if (activeSort === "municipality") sorted.sort((a,b) => (a.municipality || "").localeCompare(b.municipality || "", "ja"));
+  if (activeSort === "last_met") sorted.sort((a,b) => {
+    const aLast = Math.max(Date.parse(a.kubo?.last_met || 0) || 0, Date.parse(a.onodera?.last_met || 0) || 0);
+    const bLast = Math.max(Date.parse(b.kubo?.last_met || 0) || 0, Date.parse(b.onodera?.last_met || 0) || 0);
+    return bLast - aLast;
+  });
+  return sorted;
+}
+
+function renderStats() {
+  const all = DATA.members || [];
+  document.getElementById("stat-total").textContent = all.length;
+  document.getElementById("stat-active").textContent = all.filter(m => m.status === "active").length;
+  document.getElementById("stat-kubo").textContent = all.filter(m => m.kubo?.met).length;
+  document.getElementById("stat-onodera").textContent = all.filter(m => m.onodera?.met).length;
+  document.getElementById("stat-municipalities").textContent = new Set(all.map(m => m.municipality).filter(Boolean)).size;
+}
+
+function renderTagCloud() {
+  const all = DATA.members || [];
+  const counts = {};
+  all.forEach(m => (m.tags || []).forEach(t => counts[t] = (counts[t] || 0) + 1));
+  const tags = Object.entries(counts).sort((a,b) => b[1] - a[1]);
+  const cloud = document.getElementById("tag-cloud");
+  cloud.innerHTML = "";
+  if (tags.length === 0) {
+    cloud.innerHTML = '<span style="color: var(--text-mute); font-size: 12px;">タグはまだありません</span>';
+    return;
+  }
+  tags.forEach(([t, c]) => {
+    const chip = document.createElement("button");
+    chip.className = "tag-chip" + (activeTags.has(t) ? " active" : "");
+    chip.innerHTML = `${t}<span class="count">${c}</span>`;
+    chip.onclick = () => {
+      activeTags.has(t) ? activeTags.delete(t) : activeTags.add(t);
+      render();
+    };
+    cloud.appendChild(chip);
+  });
+}
+
+function renderCards() {
+  const list = sortMembers(filterMembers());
+  const grid = document.getElementById("cards-grid");
+  const empty = document.getElementById("empty-state");
+  grid.innerHTML = "";
+  if (list.length === 0) {
+    empty.style.display = "block";
+    return;
+  }
+  empty.style.display = "none";
+  list.forEach(m => {
+    const card = document.createElement("div");
+    const kuboMet = m.kubo?.met;
+    const onoderaMet = m.onodera?.met;
+    let cls = "card";
+    if (!kuboMet && !onoderaMet) cls += " unmet";
+    if (kuboMet && onoderaMet) cls += " both-met";
+    card.className = cls;
+    card.innerHTML = `
+      <div class="card-header">
+        <div>
+          <div class="card-name">${escapeHtml(m.name || "?")}</div>
+          ${m.kana ? `<div class="card-kana">${escapeHtml(m.kana)}</div>` : ""}
+        </div>
+        <div class="met-badges">
+          <span class="met-badge kubo ${kuboMet ? "on" : ""}">久保</span>
+          <span class="met-badge onodera ${onoderaMet ? "on" : ""}">小野寺</span>
+        </div>
+      </div>
+      <div class="card-meta">
+        ${m.municipality ? `<span class="municipality">${escapeHtml(m.municipality)}</span>` : ""}
+        ${m.joined_year ? `<span>${m.joined_year}年着任</span>` : ""}
+        ${m.status === "graduated" ? `<span>OB/OG</span>` : ""}
+      </div>
+      ${m.summary ? `<div class="card-summary">${escapeHtml(m.summary)}</div>` : ""}
+      ${m.mission ? `<div class="card-mission">${escapeHtml(m.mission)}</div>` : ""}
+      ${(m.tags || []).length > 0 ? `<div class="card-tags">${m.tags.slice(0, 5).map(t => `<span class="card-tag">${escapeHtml(t)}</span>`).join("")}</div>` : ""}
+    `;
+    card.onclick = () => openModal(m);
+    grid.appendChild(card);
+  });
+}
+
+function openModal(m) {
+  const modal = document.getElementById("modal");
+  const links = m.links || {};
+  const linkList = Object.entries(links).filter(([k,v]) => v).map(([k,v]) => `<a href="${escapeAttr(v)}" target="_blank" rel="noopener">${escapeHtml(k)}</a>`).join("");
+  modal.innerHTML = `
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <h2>${escapeHtml(m.name || "?")}</h2>
+    ${m.kana ? `<div class="modal-kana">${escapeHtml(m.kana)}</div>` : ""}
+
+    <div class="modal-section">
+      <dl class="modal-grid">
+        ${m.municipality ? `<dt>所属</dt><dd>${escapeHtml(m.municipality)}</dd>` : ""}
+        ${m.joined_year ? `<dt>着任年</dt><dd>${m.joined_year}年${m.term ? ` (${m.term})` : ""}</dd>` : ""}
+        ${m.affiliation ? `<dt>受入先</dt><dd>${escapeHtml(m.affiliation)}</dd>` : ""}
+        ${m.mission ? `<dt>ミッション</dt><dd>${escapeHtml(m.mission)}</dd>` : ""}
+        ${m.hometown ? `<dt>出身</dt><dd>${escapeHtml(m.hometown)}</dd>` : ""}
+        ${m.status ? `<dt>ステータス</dt><dd>${formatStatus(m.status)}</dd>` : ""}
+      </dl>
+    </div>
+
+    ${m.summary ? `<div class="modal-section"><h3>プロフィール</h3><p>${escapeHtml(m.summary)}</p></div>` : ""}
+
+    ${(m.tags || []).length > 0 ? `<div class="modal-section"><h3>タグ</h3><div style="display:flex;gap:6px;flex-wrap:wrap">${m.tags.map(t => `<span class="card-tag">${escapeHtml(t)}</span>`).join("")}</div></div>` : ""}
+
+    ${linkList ? `<div class="modal-section"><h3>リンク</h3><div class="modal-links">${linkList}</div></div>` : ""}
+
+    <div class="modal-section">
+      <h3>接触状況</h3>
+      <div class="memo-block kubo">
+        <div class="memo-meta">久保 ${m.kubo?.met ? `✓ 接触済${m.kubo?.last_met ? ` (最終: ${m.kubo.last_met})` : ""}` : "未接触"}</div>
+        ${m.kubo?.memo ? escapeHtml(m.kubo.memo) : '<span style="color:var(--text-mute)">メモなし</span>'}
+      </div>
+      <div class="memo-block onodera">
+        <div class="memo-meta">小野寺 ${m.onodera?.met ? `✓ 接触済${m.onodera?.last_met ? ` (最終: ${m.onodera.last_met})` : ""}` : "未接触"}</div>
+        ${m.onodera?.memo ? escapeHtml(m.onodera.memo) : '<span style="color:var(--text-mute)">メモなし</span>'}
+      </div>
+    </div>
+
+    ${m.source_url ? `<div class="modal-section"><h3>情報源</h3><a href="${escapeAttr(m.source_url)}" target="_blank" rel="noopener" style="font-size:13px;color:var(--primary)">${escapeHtml(m.source_url)}</a></div>` : ""}
+  `;
+  document.getElementById("modal-backdrop").classList.add("open");
+}
+
+function closeModal() {
+  document.getElementById("modal-backdrop").classList.remove("open");
+}
+
+function formatStatus(s) {
+  return { active: "現役", graduated: "卒業/任期満了", left: "中途退任", unknown: "不明" }[s] || s;
+}
+
+function renderDashboard() {
+  const all = DATA.members || [];
+  bar("chart-municipality", countBy(all, "municipality"));
+  bar("chart-status", countBy(all, m => formatStatus(m.status || "unknown")));
+  bar("chart-year", countBy(all, "joined_year"), { sort: "key-asc" });
+  const tagCounts = {};
+  all.forEach(m => (m.tags || []).forEach(t => tagCounts[t] = (tagCounts[t] || 0) + 1));
+  bar("chart-tags", tagCounts, { limit: 20 });
+
+  const total = all.length || 1;
+  const kuboCount = all.filter(m => m.kubo?.met).length;
+  const onoderaCount = all.filter(m => m.onodera?.met).length;
+  const bothCount = all.filter(m => m.kubo?.met && m.onodera?.met).length;
+  const noneCount = all.filter(m => !m.kubo?.met && !m.onodera?.met).length;
+  bar("chart-met", { "両方接触": bothCount, "久保のみ": kuboCount - bothCount, "小野寺のみ": onoderaCount - bothCount, "未接触": noneCount });
+  document.getElementById("kubo-rate").textContent = Math.round(kuboCount / total * 100) + "%";
+  document.getElementById("onodera-rate").textContent = Math.round(onoderaCount / total * 100) + "%";
+}
+
+function countBy(list, keyOrFn) {
+  const counts = {};
+  const fn = typeof keyOrFn === "function" ? keyOrFn : m => m[keyOrFn];
+  list.forEach(m => {
+    const k = fn(m);
+    if (k == null || k === "") return;
+    counts[k] = (counts[k] || 0) + 1;
+  });
+  return counts;
+}
+
+function bar(elId, counts, opts = {}) {
+  const el = document.getElementById(elId);
+  let entries = Object.entries(counts);
+  if (opts.sort === "key-asc") entries.sort((a,b) => String(a[0]).localeCompare(String(b[0])));
+  else entries.sort((a,b) => b[1] - a[1]);
+  if (opts.limit) entries = entries.slice(0, opts.limit);
+  const max = Math.max(...entries.map(e => e[1]), 1);
+  if (entries.length === 0) {
+    el.innerHTML = '<div style="color:var(--text-mute);font-size:12px">データなし</div>';
+    return;
+  }
+  el.innerHTML = entries.map(([k, v]) => `
+    <div class="bar-row">
+      <div class="bar-label" title="${escapeAttr(k)}">${escapeHtml(String(k))}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${(v/max)*100}%"></div></div>
+      <div class="bar-count">${v}</div>
+    </div>
+  `).join("");
+}
+
+function renderTimeline() {
+  const all = DATA.members || [];
+  const byYear = {};
+  all.forEach(m => {
+    const y = m.joined_year || "不明";
+    (byYear[y] = byYear[y] || []).push(m);
+  });
+  const years = Object.keys(byYear).sort((a,b) => {
+    if (a === "不明") return 1;
+    if (b === "不明") return -1;
+    return Number(b) - Number(a);
+  });
+  const el = document.getElementById("timeline");
+  if (years.length === 0) {
+    el.innerHTML = '<div style="color:var(--text-mute);text-align:center;padding:40px">データなし</div>';
+    return;
+  }
+  el.innerHTML = years.map(y => `
+    <div class="timeline-row">
+      <div class="timeline-year">${y}${y !== "不明" ? "年" : ""}</div>
+      <div class="timeline-members">
+        ${byYear[y].map(m => `<span class="timeline-pill" data-id="${escapeAttr(m.id)}">${escapeHtml(m.name)}<span class="muni">${escapeHtml(m.municipality || "")}</span></span>`).join("")}
+      </div>
+    </div>
+  `).join("");
+  el.querySelectorAll(".timeline-pill").forEach(p => {
+    p.onclick = () => {
+      const m = (DATA.members || []).find(x => x.id === p.dataset.id);
+      if (m) openModal(m);
+    };
+  });
+}
+
+async function renderHistory() {
+  const el = document.getElementById("history-list");
+  el.innerHTML = '<div class="history-loading">GitHubの更新履歴を読み込み中...</div>';
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/commits?path=members.json&per_page=50`);
+    if (!r.ok) throw new Error("fetch failed");
+    const commits = await r.json();
+    if (!commits.length) {
+      el.innerHTML = '<div class="history-loading">更新履歴はまだありません</div>';
+      return;
+    }
+    el.innerHTML = commits.map(c => {
+      const date = new Date(c.commit.author.date).toLocaleDateString("ja-JP", { month: "short", day: "numeric" });
+      const msg = c.commit.message.split("\n")[0];
+      const author = c.author?.login || c.commit.author.name;
+      return `<div class="history-item">
+        <div class="history-date">${date}</div>
+        <div class="history-msg"><a href="${c.html_url}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${escapeHtml(msg)}</a></div>
+        <div class="history-author">${escapeHtml(author)}</div>
+      </div>`;
+    }).join("");
+  } catch(e) {
+    el.innerHTML = '<div class="history-loading">更新履歴の取得に失敗しました（リポジトリ未公開 or オフライン）</div>';
+  }
+}
+
+function exportCSV() {
+  const all = DATA.members || [];
+  if (all.length === 0) { alert("データがありません"); return; }
+  const cols = ["name", "kana", "municipality", "joined_year", "term", "mission", "affiliation", "hometown", "status", "summary", "tags", "kubo_met", "kubo_last_met", "kubo_memo", "onodera_met", "onodera_last_met", "onodera_memo", "source_url"];
+  const rows = all.map(m => cols.map(c => {
+    let v;
+    if (c === "tags") v = (m.tags || []).join(";");
+    else if (c.startsWith("kubo_") || c.startsWith("onodera_")) {
+      const [who, ...rest] = c.split("_");
+      v = m[who]?.[rest.join("_")] ?? "";
+    }
+    else v = m[c] ?? "";
+    return `"${String(v).replace(/"/g, '""')}"`;
+  }).join(","));
+  const csv = "﻿" + cols.join(",") + "\n" + rows.join("\n");
+  const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `dotou-kyoryokutai-${new Date().toISOString().slice(0,10)}.csv`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function escapeHtml(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+}
+function escapeAttr(s) { return escapeHtml(s); }
+
+function render() {
+  renderStats();
+  renderTagCloud();
+  renderCards();
+}
+
+// Tab switching
+document.querySelectorAll(".tab").forEach(t => {
+  t.onclick = () => {
+    document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
+    document.querySelectorAll(".view").forEach(x => x.classList.remove("active"));
+    t.classList.add("active");
+    document.getElementById("view-" + t.dataset.tab).classList.add("active");
+    if (t.dataset.tab === "dashboard") renderDashboard();
+    if (t.dataset.tab === "timeline") renderTimeline();
+    if (t.dataset.tab === "history") renderHistory();
+  };
+});
+
+document.getElementById("search").oninput = e => { activeSearch = e.target.value; renderCards(); };
+document.getElementById("sort").onchange = e => { activeSort = e.target.value; renderCards(); };
+document.querySelectorAll(".met-filter button").forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll(".met-filter button").forEach(x => x.classList.remove("active"));
+    b.classList.add("active");
+    activeMet = b.dataset.met;
+    renderCards();
+  };
+});
+document.getElementById("export-csv").onclick = exportCSV;
+document.getElementById("modal-backdrop").onclick = e => { if (e.target.id === "modal-backdrop") closeModal(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+load();
+</script>
+</body>
+</html>

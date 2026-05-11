@@ -1,0 +1,3069 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-05-11",
+  "source": "Initial scrape from municipal HP and note.com",
+  "members": [
+    {
+      "id": "betsukai-001",
+      "name": "吉田 夏鈴",
+      "kana": "よしだ かりん",
+      "municipality": "別海町",
+      "joined_year": 2023,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊（2026年3月で3年任期満了予定）",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n3eba8e37152e"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-002",
+      "name": "プリコラン 美恵子",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": 2023,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": "アメリカ（在住40年）",
+      "status": "graduated",
+      "summary": "アメリカ在住40年経て別海へ、3年任期満了（2026年3月）",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n333305a9004d"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-003",
+      "name": "篁 大樹",
+      "kana": "たかむら だいき",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nf1bcac66afcc"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-004",
+      "name": "渡邉 大輔",
+      "kana": "わたなべ だいすけ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nbfdba63d45de"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-005",
+      "name": "木村 将揮",
+      "kana": "きむら まさき",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n87af2768a732"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-006",
+      "name": "中村 宏尋",
+      "kana": "なかむら ひろひろ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n90efa707b8d2"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-007",
+      "name": "野田 陽市",
+      "kana": "のだ よういち",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nf2ab03f0521c"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-008",
+      "name": "新井 優香子",
+      "kana": "あらい ゆかこ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nc5d9b2357a5b"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-009",
+      "name": "中西 哲則",
+      "kana": "なかにし あきのり",
+      "municipality": "別海町",
+      "joined_year": 2024,
+      "term": null,
+      "mission": "フリーミッション（自然認知度向上・受け入れ環境整備）",
+      "affiliation": "別海町役場",
+      "hometown": "東京都中野区",
+      "status": "active",
+      "summary": "アウトドア・野生動物撮影が趣味。任期2024/2/1-2027/1/31",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nb07dec7a4739"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nb07dec7a4739",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-010",
+      "name": "田村 寛維",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nf834c2fdc0ba"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-011",
+      "name": "大谷 義彦",
+      "kana": "おおたに よしひこ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "写真家・桜推進プロジェクト等",
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町協力隊・写真家、SAKURA MEET UP写真展等を担当",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n3af999fc84e1"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-012",
+      "name": "草間 淳子",
+      "kana": "くさま じゅんこ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nb88001047f0b"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-013",
+      "name": "入川 暁之",
+      "kana": "いりかわ あきゆき",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/naf8e63297b49"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-014",
+      "name": "中曾根 亜希",
+      "kana": "なかそね あき",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n175e992f5556"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-015",
+      "name": "池田 達哉",
+      "kana": "いけだ たつや",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n7d15860e00f5"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-016",
+      "name": "田中 利樹",
+      "kana": "たなか としき",
+      "municipality": "別海町",
+      "joined_year": 2024,
+      "term": null,
+      "mission": "フリーミッション",
+      "affiliation": "別海町役場",
+      "hometown": "群馬県桐生市",
+      "status": "active",
+      "summary": "スポーツ・ドライブ・旅行が趣味。任期2024/6/17-2027/6/16",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nf36d0eaa0836"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nf36d0eaa0836",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-017",
+      "name": "稲葉 一徹",
+      "kana": "いなば いってつ",
+      "municipality": "別海町",
+      "joined_year": 2025,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": "神奈川県小田原市",
+      "status": "active",
+      "summary": "アウトドア・写真が趣味。任期2025/1/1-2027",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n740f1091f987"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n740f1091f987",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-018",
+      "name": "鈴木 彬加",
+      "kana": "すずき あやか",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n41e9d0880c27"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-019",
+      "name": "樋野 茜",
+      "kana": "ひの あかね",
+      "municipality": "別海町",
+      "joined_year": 2024,
+      "term": null,
+      "mission": "文化財保護関連活動・キャリア教育",
+      "affiliation": "別海町役場",
+      "hometown": "京都府",
+      "status": "active",
+      "summary": "別海高校でキャリア講話も担当。任期2024/8/1-2027/7/31",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nb09052e11feb"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nb09052e11feb",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-020",
+      "name": "田中 嘉治",
+      "kana": "たなか よしはる",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n0ee60ee3a232"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-021",
+      "name": "マキ",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": 2024,
+      "term": null,
+      "mission": "住民満足度向上活動",
+      "affiliation": "別海町役場",
+      "hometown": "北海道北見市",
+      "status": "active",
+      "summary": "旅行・観光・マッサージ・ヨガが趣味。任期2024/9/1-2027/8/31",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n48e0fd9f4900"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n48e0fd9f4900",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-022",
+      "name": "郷家 早緒里",
+      "kana": "ごうけ さおり",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "住民満足度向上活動（健康と美容、国際交流）",
+      "affiliation": "別海町役場",
+      "hometown": "北海道江別市",
+      "status": "active",
+      "summary": "ウォーキング・国際交流・旅行・料理が趣味",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n1c9610ec8fd2"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n1c9610ec8fd2",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-023",
+      "name": "越智 一平",
+      "kana": "おち いっぺい",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n3c8e58bf0f28"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-024",
+      "name": "関寺 汐音",
+      "kana": "せきでら しおね",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nbe21f849e2b7"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-025",
+      "name": "岸本 光央",
+      "kana": "きしもと みつお",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n4f3634ccda81"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-026",
+      "name": "鳴川 佳奈",
+      "kana": "なるかわ かな",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n80d6f7909e3a"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-027",
+      "name": "丸山 英寿",
+      "kana": "まるやま ひでとし",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n0c21879d65df"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-028",
+      "name": "井澗 あき",
+      "kana": "いたに あき",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "町外への魅力発信",
+      "affiliation": "別海町役場",
+      "hometown": "浜松/札幌から移住",
+      "status": "active",
+      "summary": "町外向けに別海の魅力を発信",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n531805b1e94c"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n531805b1e94c",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-029",
+      "name": "岡本 眞東",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n6a640c88064f"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-030",
+      "name": "岸本 冊瑚",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n154e0d66c074"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-031",
+      "name": "本間 満",
+      "kana": "ほんま みつる",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "スポーツによる地域活性化",
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "スポーツによる地域活性化に取り組む",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n0026802164fc"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n0026802164fc",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-032",
+      "name": "野村 倖平",
+      "kana": "のむら こうへい",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nd333fe246cb1"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-033",
+      "name": "外石 雄大",
+      "kana": "とのいし ゆうだい",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n31dd17fc3d41"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-034",
+      "name": "松田 恵永",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n63e006ce3be2"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-035",
+      "name": "繁里 悠矢",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n3e8e9cb8e915"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-036",
+      "name": "和田 博司",
+      "kana": "わだ ひろし",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": "大阪府枚方市",
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nf49178d69f1c"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nf49178d69f1c",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-037",
+      "name": "和田 アマンダ",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊（和田博司隊員と関連）",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n58d96bb4a19e"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-038",
+      "name": "佐藤 舞",
+      "kana": "さとう まい",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "発達支援・自閉症啓発",
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "Light it Up BLUE in BETSUKAI代表、ペアレントメンター活動",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n40b13824c51c"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n40b13824c51c",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-039",
+      "name": "湯沢 欣幸",
+      "kana": "ゆざわ よしゆき",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n81c7a720da1e"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-040",
+      "name": "平田 圭祐",
+      "kana": "ひらた けいすけ",
+      "municipality": "別海町",
+      "joined_year": 2026,
+      "term": null,
+      "mission": "鳥獣被害対策活動",
+      "affiliation": "別海町役場",
+      "hometown": "北海道札幌市",
+      "status": "active",
+      "summary": "ゲーム・コーヒーが趣味。任期2026/4/14-2029/4/13",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n29ff25f167c5"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n29ff25f167c5",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-041",
+      "name": "山口 由加利",
+      "kana": "やまぐち ゆかり",
+      "municipality": "別海町",
+      "joined_year": 2026,
+      "term": null,
+      "mission": "子どもの育ち支援活動",
+      "affiliation": "別海町役場",
+      "hometown": "埼玉県蕨市",
+      "status": "active",
+      "summary": "ボウリング・アウトドアが趣味。任期2026/4/21-2029/4/20",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n5e97d7785b0c"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n5e97d7785b0c",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-042",
+      "name": "西山 裕",
+      "kana": "にしやま ゆたか",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": "兵庫県神戸市",
+      "status": "active",
+      "summary": "シーカヤック・サイクルツアー・AI研究・スポーツ観戦が趣味",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n34a0d7be1168"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n34a0d7be1168",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-043",
+      "name": "丹羽 レイコ",
+      "kana": "にわ れいこ",
+      "municipality": "別海町",
+      "joined_year": 2026,
+      "term": null,
+      "mission": "女性活躍推進",
+      "affiliation": "別海町役場",
+      "hometown": "福岡市",
+      "status": "active",
+      "summary": "旅行・映画・ゲーム・美容が趣味。任期2026/5/1-2029/4/30",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nc25b707e4f72"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nc25b707e4f72",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-044",
+      "name": "小林 敦司",
+      "kana": "こばやし あつし",
+      "municipality": "別海町",
+      "joined_year": 2025,
+      "term": null,
+      "mission": "スポーツ参加拡大",
+      "affiliation": "別海町役場",
+      "hometown": "東京都渋谷区",
+      "status": "active",
+      "summary": "食べ歩きが趣味、好物は餅・かまぼこ・ホタテ。任期2025/5/8-2028/5/7",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nadfc3f58429c"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nadfc3f58429c",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-045",
+      "name": "石田 卓也",
+      "kana": "いしだ たくや",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "アウトドアガイド（自然魅力発信・滞在型観光促進）",
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "アウトドアガイドとして自然の魅力を発信",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/ncd19025983d4"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/ncd19025983d4",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-046",
+      "name": "久保 利美彩",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nccae0cec643e"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-047",
+      "name": "権藤 幸成",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n35e6f7703a2e"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-048",
+      "name": "西山 ヒロタカ",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊（西山裕とは別人物）",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n741a75bf0727"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-049",
+      "name": "糸洲 直也",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nef58efe600b5"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-050",
+      "name": "宮嶋 洋平",
+      "kana": "みやじま ようへい",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nf67637298cb8"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-051",
+      "name": "上川 努",
+      "kana": "かみかわ つとむ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n065502aa221d"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-052",
+      "name": "國松 永喜",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n3efc1dca8407"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-053",
+      "name": "太田 雄斗",
+      "kana": "おおた ゆうと",
+      "municipality": "別海町",
+      "joined_year": 2025,
+      "term": null,
+      "mission": "町づくり・情報発信",
+      "affiliation": "別海町役場",
+      "hometown": "北海道別海町",
+      "status": "active",
+      "summary": "別海町出身、サイクリング趣味。任期2025/9/1-2028/8/31",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n3bde516615b8"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n3bde516615b8",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-054",
+      "name": "中浦 壮騎",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n7e3ec6610c24"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-055",
+      "name": "日向寺 昌仁",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nd0abcd61ce24"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-056",
+      "name": "中西 希実",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "別海町地域おこし協力隊（中西哲則とは別人物）",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n8c78bd76f1bf"
+      },
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-057",
+      "name": "久末 倫瑠",
+      "kana": "ひさすえ ともる",
+      "municipality": "別海町",
+      "joined_year": 2025,
+      "term": null,
+      "mission": "調理人財（食関連）",
+      "affiliation": "別海町役場",
+      "hometown": "北海道別海町",
+      "status": "active",
+      "summary": "別海町出身、札幌の調理学校→関東で勤務。任期2025/10/1-2028/9/30",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nf5a8c125f994"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nf5a8c125f994",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-058",
+      "name": "家倉 凌",
+      "kana": "やぐら りょう",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "天然記念物調査・湿原保全研究",
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "天然記念物調査・湿原保全に従事",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n416700b6869e"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n416700b6869e",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-059",
+      "name": "髙岸 良徹",
+      "kana": "たかぎし りょうてつ",
+      "municipality": "別海町",
+      "joined_year": 2025,
+      "term": null,
+      "mission": "農業・酪農（特産野菜・果樹栽培研究）",
+      "affiliation": "別海町役場",
+      "hometown": "佐賀県",
+      "status": "active",
+      "summary": "岩手で野菜栽培→酪農ヘルパー経て10月着任、特産品栽培研究",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/nd8f2ce07dce9"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/nd8f2ce07dce9",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-060",
+      "name": "野呂 愛琳",
+      "kana": "のろ あいり",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "ふるさと納税大学プログラム",
+      "affiliation": "別海町役場",
+      "hometown": "東京都葛飾区",
+      "status": "active",
+      "summary": "登山・キャンプ・写真・ドライブ・スキー・料理が趣味",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n2be0bc4252f0"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n2be0bc4252f0",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-061",
+      "name": "大橋 拓真",
+      "kana": "おおはし たくま",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "若年層人口増加促進",
+      "affiliation": "別海町役場",
+      "hometown": "大阪府茨木市",
+      "status": "active",
+      "summary": "読書・ピアノ・思索が趣味、若年層人口増加推進",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n44fab21d8ccc"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n44fab21d8ccc",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-062",
+      "name": "廣瀬 陽子",
+      "kana": "ひろせ ようこ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "女性活躍推進・健康美容",
+      "affiliation": "別海町役場",
+      "hometown": "北海道札幌市",
+      "status": "active",
+      "summary": "銭湯・温泉・音楽・映画鑑賞が趣味、女性活躍を推進",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n67b4d11c824b"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n67b4d11c824b",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-063",
+      "name": "長島 孝典",
+      "kana": "ながしま たかのり",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": "町づくり・情報発信（写真・Web）",
+      "affiliation": "別海町役場",
+      "hometown": "埼玉県ときがわ町",
+      "status": "active",
+      "summary": "写真・旅・温泉・ドラム・音楽が趣味、写真とWebで魅力発信",
+      "links": {
+        "note": "https://betsukai-town.note.jp/n/n8cfeda51f4a3"
+      },
+      "source_url": "https://betsukai-town.note.jp/n/n8cfeda51f4a3",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-064",
+      "name": "（氏名未確認・公式note 64人目）",
+      "kana": null,
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "別海町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "公式HP上で64名と記載、note記事リンクから1名分の名前情報が抜けていた可能性",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-001",
+      "name": "三原 萌佳",
+      "kana": "みはら もえか",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "現・地域プロジェクトマネージャー",
+      "hometown": null,
+      "status": "graduated",
+      "summary": "2025年4月に地域プロジェクトマネージャーへ移行（任期満了→継続従事）",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-002",
+      "name": "久保田 郁也",
+      "kana": "くぼた ふみや",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": null,
+      "hometown": null,
+      "status": "graduated",
+      "summary": "2024年9月30日任期満了",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-003",
+      "name": "上田 昌司",
+      "kana": "うえだ しょうじ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "現・地域プロジェクトマネージャー",
+      "hometown": null,
+      "status": "graduated",
+      "summary": "2024年12月1日地域プロジェクトマネージャーへ移行",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-004",
+      "name": "重延 直人",
+      "kana": "しげのぶ なおと",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": null,
+      "hometown": null,
+      "status": "left",
+      "summary": "2025年6月30日退任",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "中途退任"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-005",
+      "name": "菊地 唯",
+      "kana": "きくち ゆい",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": null,
+      "hometown": null,
+      "status": "left",
+      "summary": "2025年7月31日退任",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "中途退任"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-006",
+      "name": "松本 純一",
+      "kana": "まつもと じゅんいち",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": null,
+      "hometown": null,
+      "status": "graduated",
+      "summary": "2025年9月30日任期満了",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-007",
+      "name": "近藤 信宏",
+      "kana": "こんどう のぶひろ",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": null,
+      "hometown": null,
+      "status": "graduated",
+      "summary": "2025年9月30日任期満了",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "betsukai-ob-008",
+      "name": "徳田 正量",
+      "kana": "とくだ まさかず",
+      "municipality": "別海町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": null,
+      "hometown": null,
+      "status": "left",
+      "summary": "2025年9月30日退任",
+      "links": {},
+      "source_url": "https://betsukai.jp/gyosei/seisaku/chiikiokoshi/",
+      "tags": [
+        "協力隊",
+        "別海町",
+        "中途退任"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "nemuro-001",
+      "name": "髙橋 竜太",
+      "kana": "たかはし りゅうた",
+      "municipality": "根室市",
+      "joined_year": 2023,
+      "term": null,
+      "mission": "釣り起こし推進員/サウナ・グランピング",
+      "affiliation": "根室市総合政策部",
+      "hometown": "千葉県",
+      "status": "active",
+      "summary": "千葉のグランピング場勤務経験。グランピング施設実証実験、根室サウナ祭り2024主催",
+      "links": {
+        "web": "https://nemurocity-iju.com/community_interview/interview_3/"
+      },
+      "source_url": "https://nemurocity-iju.com/community_interview/interview_3/",
+      "tags": [
+        "協力隊",
+        "根室市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "nemuro-002",
+      "name": "笠原 優子",
+      "kana": "かさはら ゆうこ",
+      "municipality": "根室市",
+      "joined_year": null,
+      "term": null,
+      "mission": "デザイン・情報発信",
+      "affiliation": "根室市総合政策部",
+      "hometown": null,
+      "status": "active",
+      "summary": "デザイン業出身の地域おこし協力隊員",
+      "links": {
+        "web": "https://nemurocity-iju.com/community_interview/interview_4/"
+      },
+      "source_url": "https://nemurocity-iju.com/community_interview/interview_4/",
+      "tags": [
+        "協力隊",
+        "根室市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "nemuro-003",
+      "name": "鈴木 康史",
+      "kana": "すずき やすし",
+      "municipality": "根室市",
+      "joined_year": null,
+      "term": null,
+      "mission": "情報発信推進員（動画制作）",
+      "affiliation": "根室市総合政策部",
+      "hometown": null,
+      "status": "active",
+      "summary": "動画制作・情報発信を担当",
+      "links": {
+        "web": "https://nemurocity-iju.com/community_interview/interview_1/"
+      },
+      "source_url": "https://nemurocity-iju.com/community_interview/interview_1/",
+      "tags": [
+        "協力隊",
+        "根室市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "nemuro-004",
+      "name": "川島 ゆみ",
+      "kana": "かわしま ゆみ",
+      "municipality": "根室市",
+      "joined_year": null,
+      "term": null,
+      "mission": "発声・健康/根室の魅力発信",
+      "affiliation": "根室市総合政策部",
+      "hometown": null,
+      "status": "active",
+      "summary": "健康な発声をテーマに根室の魅力をPR",
+      "links": {
+        "web": "https://nemurocity-iju.com/community_interview/interview_12/"
+      },
+      "source_url": "https://nemurocity-iju.com/community_interview/interview_12/",
+      "tags": [
+        "協力隊",
+        "根室市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "nakashibetsu-001",
+      "name": "宮長 寛大",
+      "kana": "みやなが かんだい",
+      "municipality": "中標津町",
+      "joined_year": 2021,
+      "term": null,
+      "mission": "観光協会事務支援・観光資源発掘・SNS発信",
+      "affiliation": "（一社）なかしべつ観光協会",
+      "hometown": "兵庫県高砂市",
+      "status": "active",
+      "summary": "JICA海外協力隊（野球）出身。2021年10月着任、観光協会事務支援",
+      "links": {
+        "note": "https://note.com/candyboy38/"
+      },
+      "source_url": "https://note.com/candyboy38/n/n9291e7c29dbf",
+      "tags": [
+        "協力隊",
+        "中標津町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "nakashibetsu-002",
+      "name": "安藤 響平",
+      "kana": "あんどう きょうへい",
+      "municipality": "中標津町",
+      "joined_year": 2023,
+      "term": null,
+      "mission": "観光プロモーション/Webライティング",
+      "affiliation": "（一社）なかしべつ観光協会",
+      "hometown": null,
+      "status": "active",
+      "summary": "フリーランスWebライターでもあり、観光協会勤務（7月1日採用）",
+      "links": {},
+      "source_url": "https://kushironews.jp/2023/08/06/445340/",
+      "tags": [
+        "協力隊",
+        "中標津町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "nakashibetsu-003",
+      "name": "原口 美雪",
+      "kana": "はらぐち みゆき",
+      "municipality": "中標津町",
+      "joined_year": 2025,
+      "term": null,
+      "mission": "編集とナレーションで伝える 中標津の魅力発信プロジェクト",
+      "affiliation": "委託型（ふるさと開拓ラボと包括連携）",
+      "hometown": null,
+      "status": "active",
+      "summary": "動画編集とナレーションを活かし、映像×音声で町の魅力を発信。R7.6.9委嘱",
+      "links": {},
+      "source_url": "https://www.nakashibetsu.jp/chousei/machizukuri/kyouryokutai/chakunin/",
+      "tags": [
+        "協力隊",
+        "中標津町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "shibetsu-001",
+      "name": "（標津サーモン科学館支援員・氏名未確認）",
+      "kana": null,
+      "municipality": "標津町",
+      "joined_year": null,
+      "term": null,
+      "mission": "標津サーモン科学館支援員",
+      "affiliation": "標津サーモン科学館",
+      "hometown": null,
+      "status": "active",
+      "summary": "サーモン科学館ブログに『地域おこし協力隊 門』表記が一度確認できるが、断定できる情報源なし",
+      "links": {
+        "web": "https://shibetsusalmon.blogspot.com/"
+      },
+      "source_url": "https://www.shibetsutown.jp/topics/2082/",
+      "tags": [
+        "協力隊",
+        "標津町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "rausu-001",
+      "name": "笹崎 浩丸",
+      "kana": "ささざき ひろまる",
+      "municipality": "羅臼町",
+      "joined_year": null,
+      "term": null,
+      "mission": "地域おこし協力隊（現役）",
+      "affiliation": "羅臼町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "現役の羅臼町地域おこし協力隊員",
+      "links": {},
+      "source_url": "https://kurashigoto.hokkaido.jp/report/20250804060000.php",
+      "tags": [
+        "協力隊",
+        "羅臼町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "rausu-ob-001",
+      "name": "佐脇 星",
+      "kana": "さわき ひかり",
+      "municipality": "羅臼町",
+      "joined_year": 2021,
+      "term": null,
+      "mission": "町情報発信（写真・動画撮影、PR、移住相談対応）",
+      "affiliation": "羅臼町役場（OB）",
+      "hometown": "兵庫県神戸市",
+      "status": "graduated",
+      "summary": "近畿大学卒業後2021年4月着任、5年目の現在も羅臼在住",
+      "links": {},
+      "source_url": "https://kurashigoto.hokkaido.jp/report/20250804060000.php",
+      "tags": [
+        "協力隊",
+        "羅臼町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "kushiro-001",
+      "name": "成田 一幸",
+      "kana": "なりた かずゆき",
+      "municipality": "釧路市",
+      "joined_year": null,
+      "term": null,
+      "mission": "イベントによる地域活性化（音楽プロジェクト『M！gration』）",
+      "affiliation": "阿寒町行政センター",
+      "hometown": null,
+      "status": "active",
+      "summary": "32歳。音楽などを通じた地域活性化プロジェクト『M！gration』を発足",
+      "links": {},
+      "source_url": "https://kushironews.jp/2025/03/14/575501/",
+      "tags": [
+        "協力隊",
+        "釧路市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "kushiro-002",
+      "name": "西本 将来",
+      "kana": "にしもと しょうらい",
+      "municipality": "釧路市",
+      "joined_year": 2025,
+      "term": null,
+      "mission": "地域づくり推進コーディネーター（空き家対策・移住推進）",
+      "affiliation": "阿寒町行政センター",
+      "hometown": null,
+      "status": "active",
+      "summary": "25歳。2025年9月1日着任、空き家・移住推進を担当",
+      "links": {},
+      "source_url": "https://kushironews.jp/2025/10/07/621164/",
+      "tags": [
+        "協力隊",
+        "釧路市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "kushiro-003",
+      "name": "山口（氏名未確定）",
+      "kana": null,
+      "municipality": "釧路市",
+      "joined_year": null,
+      "term": null,
+      "mission": "スマホ相談員（デジタルデバイド解消）",
+      "affiliation": "釧路市総務部情報システム課",
+      "hometown": null,
+      "status": "active",
+      "summary": "市内のスマホ相談に従事する協力隊員（公式記載は『山口さん』）",
+      "links": {
+        "web": "https://www.city.kushiro.lg.jp/shisei/shisaku/1008402/1015204.html"
+      },
+      "source_url": "https://www.city.kushiro.lg.jp/shisei/shisaku/1008402/1015204.html",
+      "tags": [
+        "協力隊",
+        "釧路市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "kushiro-004",
+      "name": "（音別地域おこし協力隊・氏名未確認）",
+      "kana": null,
+      "municipality": "釧路市",
+      "joined_year": null,
+      "term": null,
+      "mission": "観光振興支援員（音別憩いの森キャンプ場魅力向上）",
+      "affiliation": "音別町行政センター 地域振興課",
+      "hometown": null,
+      "status": "active",
+      "summary": "2025年3月1日以降着任、音別エリアでキャンプ場運営に従事（氏名公開情報未確認）",
+      "links": {
+        "web": "https://www.city.kushiro.lg.jp/shisei/kouhoukouchou/1003572/1003587/1015245/index.html"
+      },
+      "source_url": "https://hokkaido-chiikiokoshi.jp/recruitment/5186/",
+      "tags": [
+        "協力隊",
+        "釧路市",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "hamanaka-001",
+      "name": "内田 愛実",
+      "kana": "うちだ まなみ",
+      "municipality": "浜中町",
+      "joined_year": null,
+      "term": null,
+      "mission": "自然環境プロデューサー（環境保全・自然観察）",
+      "affiliation": "浜中町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "子どもの頃から自然・昆虫観察が好きで、道内大の生物産業学部進学後浜中で活動",
+      "links": {
+        "web": "https://hokkaido-chiikiokoshi.jp/member_introduction/environmental-preservation/1030/"
+      },
+      "source_url": "https://hokkaido-chiikiokoshi.jp/member_introduction/environmental-preservation/1030/",
+      "tags": [
+        "協力隊",
+        "浜中町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "hamanaka-002",
+      "name": "meru yoshii（吉井／詳細未確認）",
+      "kana": null,
+      "municipality": "浜中町",
+      "joined_year": 2025,
+      "term": null,
+      "mission": null,
+      "affiliation": "浜中町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "Instagram @mel_hamanaka 浜中町地域おこし協力隊として2025年4月委嘱の6名のうち1名と推定",
+      "links": {
+        "instagram": "https://www.instagram.com/mel_hamanaka/"
+      },
+      "source_url": "https://www.townhamanaka.jp/digicame/2025_digicame/2025-0502-1133-55.html",
+      "tags": [
+        "協力隊",
+        "浜中町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "shibecha-001",
+      "name": "中道 智大",
+      "kana": "なかみち ともひろ",
+      "municipality": "標茶町",
+      "joined_year": null,
+      "term": null,
+      "mission": "YouTube/写真/映像による魅力発信",
+      "affiliation": "標茶町役場",
+      "hometown": "千葉県",
+      "status": "active",
+      "summary": "千葉から犬と暮らすため移住。標茶町地域おこし協力隊・写真家・映像クリエイター",
+      "links": {
+        "web": "https://domingo.ne.jp/article/9535"
+      },
+      "source_url": "https://domingo.ne.jp/article/9535",
+      "tags": [
+        "協力隊",
+        "標茶町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "teshikaga-001",
+      "name": "木龍 奈津子",
+      "kana": "きりゅう なつこ",
+      "municipality": "弟子屈町",
+      "joined_year": 2022,
+      "term": null,
+      "mission": "ワイン事業推進支援員",
+      "affiliation": "弟子屈町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "2022年5月着任時50歳、ワイン事業推進担当",
+      "links": {},
+      "source_url": "https://www.town.teshikaga.hokkaido.jp/iju/chiikiokoshikyoryokutai/index.html",
+      "tags": [
+        "協力隊",
+        "弟子屈町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "teshikaga-002",
+      "name": "寳澤 奈緒子",
+      "kana": "ほうざわ なおこ",
+      "municipality": "弟子屈町",
+      "joined_year": 2022,
+      "term": null,
+      "mission": "水泳指導支援員",
+      "affiliation": "弟子屈町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "2022年5月着任時50歳、水泳指導支援担当",
+      "links": {},
+      "source_url": "https://www.town.teshikaga.hokkaido.jp/iju/chiikiokoshikyoryokutai/index.html",
+      "tags": [
+        "協力隊",
+        "弟子屈町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "teshikaga-003",
+      "name": "小島 萌",
+      "kana": "こじま もえ",
+      "municipality": "弟子屈町",
+      "joined_year": 2022,
+      "term": null,
+      "mission": "移住戦略支援員",
+      "affiliation": "弟子屈町役場",
+      "hometown": "神奈川県横浜市",
+      "status": "active",
+      "summary": "2022年5月着任時25歳、移住戦略担当（北海道在住約3年）",
+      "links": {
+        "note": "https://note.com/lively_lily913/"
+      },
+      "source_url": "https://www.town.teshikaga.hokkaido.jp/iju/chiikiokoshikyoryokutai/3959.html",
+      "tags": [
+        "協力隊",
+        "弟子屈町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "teshikaga-004",
+      "name": "高橋 志学",
+      "kana": "たかはし しがく",
+      "municipality": "弟子屈町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "弟子屈町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "弟子屈町地域おこし協力隊（公式HP紹介）",
+      "links": {},
+      "source_url": "https://www.town.teshikaga.hokkaido.jp/iju/chiikiokoshikyoryokutai/index.html",
+      "tags": [
+        "協力隊",
+        "弟子屈町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "teshikaga-005",
+      "name": "井出 千種",
+      "kana": "いで ちぐさ",
+      "municipality": "弟子屈町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "弟子屈町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "弟子屈町地域おこし協力隊（公式HP紹介）",
+      "links": {},
+      "source_url": "https://www.town.teshikaga.hokkaido.jp/iju/chiikiokoshikyoryokutai/index.html",
+      "tags": [
+        "協力隊",
+        "弟子屈町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "teshikaga-006",
+      "name": "嶋 裕香",
+      "kana": "しま ゆか",
+      "municipality": "弟子屈町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": "弟子屈町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "弟子屈町地域おこし協力隊（公式HP紹介）",
+      "links": {},
+      "source_url": "https://www.town.teshikaga.hokkaido.jp/iju/chiikiokoshikyoryokutai/index.html",
+      "tags": [
+        "協力隊",
+        "弟子屈町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "teshikaga-ob-001",
+      "name": "川上 椋輔",
+      "kana": "かわかみ りょうすけ",
+      "municipality": "弟子屈町",
+      "joined_year": null,
+      "term": null,
+      "mission": null,
+      "affiliation": null,
+      "hometown": null,
+      "status": "graduated",
+      "summary": "元UHBアナウンサー、弟子屈町元地域おこし協力隊員",
+      "links": {},
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA",
+      "tags": [
+        "協力隊",
+        "弟子屈町",
+        "OB/OG"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    },
+    {
+      "id": "shiranuka-001",
+      "name": "（白糠町タンゴ振興隊員・氏名未確認）",
+      "kana": null,
+      "municipality": "白糠町",
+      "joined_year": null,
+      "term": null,
+      "mission": "町外向け魅力発信／タンゴサークル講師",
+      "affiliation": "白糠町役場",
+      "hometown": null,
+      "status": "active",
+      "summary": "歯科衛生士・販売員・テレビ局勤務経験を経て着任、白糠をタンゴの町にする野望",
+      "links": {
+        "web": "https://www.iju-join.jp/chiikiokoshi_report_cont/no30/page2.html"
+      },
+      "source_url": "https://www.iju-join.jp/chiikiokoshi_report_cont/no30/page2.html",
+      "tags": [
+        "協力隊",
+        "白糠町",
+        "現役"
+      ],
+      "kubo": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      },
+      "onodera": {
+        "met": false,
+        "last_met": null,
+        "memo": ""
+      }
+    }
+  ]
+}
